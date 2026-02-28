@@ -1,0 +1,16 @@
+<mapper namespace="com.example.firedetect.mapper.FenceMapper">
+    <resultMap id="fenceResultMap" type="com.example.firedetect.model.Fence">
+        <result property="points" column="points" typeHandler="com.example.firedetect.handler.ListPointTypeHandler"/>
+    </resultMap>
+
+    <insert id="insertFence" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO fence (points)
+        VALUES (#{points, typeHandler=com.example.firedetect.handler.ListPointTypeHandler});
+    </insert>
+
+    <select id="getFenceById" resultMap="fenceResultMap">
+        SELECT id, points
+        FROM fence
+        WHERE id = #{id};
+    </select>
+</mapper>

@@ -1,0 +1,71 @@
+
+#nginx:
+#  rtmp:
+#    url: rtmp://192.168.1.12:1935/live  # RTMP 推流地址
+#    timeout: 2000000                    # 超时时间（单位：微秒）
+#  hls:
+#    url: http://192.168.1.12:8081/hls    # HLS 播放地址
+
+
+spring:
+  application:
+    name: server
+  datasource:
+    username: root
+    password: Firedetect1234!
+    #password: cms20031029
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/firedetect
+mybatis:
+  type-handlers-package: com.example.firedetect.handler
+
+  # 添加CORS配置
+  web:
+    cors:
+      mappings:
+        "/firedetect/**":
+          allowed-origins: "http://192.168.1.30:5173"   # 允许来自该IP的请求
+          allowed-methods: "GET,POST,PUT,DELETE"       # 允许的HTTP方法
+          allow-credentials: true                       # 允许携带凭证
+  servlet:
+    multipart:
+      enabled: true               # 启用文件上传功能
+      max-file-size: 10MB          # 最大单个文件上传大小
+      max-request-size: 10MB       # 最大请求大小（包括所有文件和表单数据）
+      file-size-threshold: 2MB     # 文件达到该大小时将写入磁盘（而不是内存）
+
+  # 上传配置
+upload:
+  #localPath: /D:/face/
+  localpath: ./face/
+  accessPath: /firedetect/
+
+# 添加JVM参数，避免xml解析问题
+spring-boot:
+  run:
+    jvmArguments: "--add-exports=java.xml/com.sun.org.apache.xerces.internal.dom=ALL-UNNAMED"
+
+# 配置server端口及其他信息（可根据需要修改）
+server:
+  port: 8080
+
+sensor:
+  port: 10123
+
+PTZ:
+  port: 10123
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: DEBUG
+    org.hibernate.SQL: DEBUG
+  file:
+    name: ./logs/app.log
+# 阿里云短信服务配置
+aliyun:
+  sms:
+    # 替换为你的 AccessKey ID
+    # 替换为你的 AccessKey Secret
+    # 短信签名
+    # 短信模板ID

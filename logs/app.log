@@ -1,0 +1,150 @@
+2025-06-22 16:47:38.576  INFO 26280 --- [main] c.e.firedetect.FiredetectApplication     : Starting FiredetectApplication using Java 1.8.0_241 on localhost with PID 26280 (D:\APP\java project\firedetect\target\classes started by 19183 in D:\APP\java project\firedetect)
+2025-06-22 16:47:38.581  INFO 26280 --- [main] c.e.firedetect.FiredetectApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-06-22 16:47:39.568  INFO 26280 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-06-22 16:47:39.580  INFO 26280 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-06-22 16:47:39.580  INFO 26280 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.62]
+2025-06-22 16:47:39.769  INFO 26280 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-06-22 16:47:39.769  INFO 26280 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1154 ms
+2025-06-22 16:47:40.996  WARN 26280 --- [main] c.b.m.core.injector.methods.Insert       : [com.example.firedetect.mapper.FenceMapper.insert] Has been loaded by XML or SqlProvider or Mybatis's Annotation, so ignoring this injection for [class com.baomidou.mybatisplus.core.injector.methods.Insert]
+2025-06-22 16:47:40.997  WARN 26280 --- [main] c.b.m.core.injector.methods.Delete       : [com.example.firedetect.mapper.FenceMapper.delete] Has been loaded by XML or SqlProvider or Mybatis's Annotation, so ignoring this injection for [class com.baomidou.mybatisplus.core.injector.methods.Delete]
+2025-06-22 16:47:41.000  WARN 26280 --- [main] c.b.m.core.injector.methods.Update       : [com.example.firedetect.mapper.FenceMapper.update] Has been loaded by XML or SqlProvider or Mybatis's Annotation, so ignoring this injection for [class com.baomidou.mybatisplus.core.injector.methods.Update]
+2025-06-22 16:47:41.630 DEBUG 26280 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-06-22 16:47:41.672 DEBUG 26280 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 28 mappings in 'requestMappingHandlerMapping'
+2025-06-22 16:47:41.693 DEBUG 26280 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-06-22 16:47:41.699 DEBUG 26280 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-06-22 16:47:41.797  WARN 26280 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: b6fe5f03-39f9-456c-9594-13fd4b0f3154
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-06-22 16:47:41.852  INFO 26280 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will not secure any request
+2025-06-22 16:47:41.892  INFO 26280 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-06-22 16:47:41.900  INFO 26280 --- [main] c.e.firedetect.FiredetectApplication     : Started FiredetectApplication in 3.671 seconds (JVM running for 4.746)
+2025-06-22 16:49:56.708  INFO 26280 --- [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-06-22 16:49:56.708  INFO 26280 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-06-22 16:49:56.708 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2025-06-22 16:49:56.708 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2025-06-22 16:49:56.709 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2025-06-22 16:49:56.709 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@a1cb966
+2025-06-22 16:49:56.709 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@1f1f92bc
+2025-06-22 16:49:56.709 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-06-22 16:49:56.709  INFO 26280 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-06-22 16:49:56.721 DEBUG 26280 --- [http-nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.firedetect.controller.TemperatureController#getHighestTemperature(String, String, String)
+2025-06-22 16:49:56.727 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/firedetect/temperature/highest-temperature?deviceIp=192.168.1.19&username=888888&password=888888", parameters={masked}
+2025-06-22 16:49:56.727 DEBUG 26280 --- [http-nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.firedetect.controller.TemperatureController#getHighestTemperature(String, String, String)
+2025-06-22 16:49:56.739  INFO 26280 --- [http-nio-8080-exec-3] c.e.f.services.Impl.DeviceAuthService    : Access token expired or needs refresh. Attempting to acquire new token...
+2025-06-22 16:49:56.758 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.client.RestTemplate              : HTTP POST http://192.168.1.19/api/v1/token
+2025-06-22 16:49:56.784 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
+2025-06-22 16:49:56.791 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.client.RestTemplate              : Writing [TokenRequest(user=21218cca77804d2ba1922c33e0151105, key=21218cca77804d2ba1922c33e0151105)] as "application/json"
+2025-06-22 16:49:56.809 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.client.RestTemplate              : Response 200 OK
+2025-06-22 16:49:56.810 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.client.RestTemplate              : Reading to [com.example.firedetect.entity.TokenResponse]
+2025-06-22 16:49:56.816  INFO 26280 --- [http-nio-8080-exec-3] c.e.f.services.Impl.DeviceAuthService    : Successfully acquired new access token. Expires at: Mon Jun 23 16:47:10 CST 2025
+2025-06-22 16:49:56.818 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.client.RestTemplate              : HTTP GET http://192.168.1.19/api/v1/measurement/globTemp
+2025-06-22 16:49:56.821 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
+2025-06-22 16:49:56.825 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.client.RestTemplate              : Response 200 OK
+2025-06-22 16:49:56.825 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.client.RestTemplate              : Reading to [com.example.firedetect.entity.GlobalTemperatureResponse]
+2025-06-22 16:49:56.827  INFO 26280 --- [http-nio-8080-exec-3] c.e.f.s.Impl.DeviceMeasurementService    : Successfully retrieved global temperature from 192.168.1.19. Max temp: 33.450005
+2025-06-22 16:49:56.832 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2025-06-22 16:49:56.832 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [33.450005]
+2025-06-22 16:49:56.836 DEBUG 26280 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-06-22 16:59:19.274  INFO 19608 --- [main] c.e.firedetect.FiredetectApplication     : Starting FiredetectApplication using Java 1.8.0_241 on localhost with PID 19608 (D:\APP\java project\firedetect\target\classes started by 19183 in D:\APP\java project\firedetect)
+2025-06-22 16:59:19.276  INFO 19608 --- [main] c.e.firedetect.FiredetectApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-06-22 16:59:20.037  INFO 19608 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-06-22 16:59:20.043  INFO 19608 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-06-22 16:59:20.044  INFO 19608 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.62]
+2025-06-22 16:59:20.176  INFO 19608 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-06-22 16:59:20.176  INFO 19608 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 871 ms
+2025-06-22 16:59:21.305  WARN 19608 --- [main] c.b.m.core.injector.methods.Insert       : [com.example.firedetect.mapper.FenceMapper.insert] Has been loaded by XML or SqlProvider or Mybatis's Annotation, so ignoring this injection for [class com.baomidou.mybatisplus.core.injector.methods.Insert]
+2025-06-22 16:59:21.307  WARN 19608 --- [main] c.b.m.core.injector.methods.Delete       : [com.example.firedetect.mapper.FenceMapper.delete] Has been loaded by XML or SqlProvider or Mybatis's Annotation, so ignoring this injection for [class com.baomidou.mybatisplus.core.injector.methods.Delete]
+2025-06-22 16:59:21.309  WARN 19608 --- [main] c.b.m.core.injector.methods.Update       : [com.example.firedetect.mapper.FenceMapper.update] Has been loaded by XML or SqlProvider or Mybatis's Annotation, so ignoring this injection for [class com.baomidou.mybatisplus.core.injector.methods.Update]
+2025-06-22 16:59:21.897 DEBUG 19608 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-06-22 16:59:21.936 DEBUG 19608 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 28 mappings in 'requestMappingHandlerMapping'
+2025-06-22 16:59:21.959 DEBUG 19608 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-06-22 16:59:21.966 DEBUG 19608 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-06-22 16:59:22.065  WARN 19608 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: cdd607f8-3f2b-4f91-bd1c-c40d2083b9f3
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-06-22 16:59:22.117  INFO 19608 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will not secure any request
+2025-06-22 16:59:22.161  INFO 19608 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-06-22 16:59:22.169  INFO 19608 --- [main] c.e.firedetect.FiredetectApplication     : Started FiredetectApplication in 3.141 seconds (JVM running for 4.055)
+2025-06-22 16:59:25.319  INFO 19608 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-06-22 16:59:25.319  INFO 19608 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-06-22 16:59:25.319 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2025-06-22 16:59:25.319 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2025-06-22 16:59:25.320 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2025-06-22 16:59:25.320 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@7a00e38d
+2025-06-22 16:59:25.322 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@481baae2
+2025-06-22 16:59:25.322 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-06-22 16:59:25.322  INFO 19608 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-06-22 16:59:25.334 DEBUG 19608 --- [http-nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.firedetect.controller.TemperatureController#getHighestTemperature(String)
+2025-06-22 16:59:25.339 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/firedetect/temperature/highest-temperature?deviceIp=192.168.1.19", parameters={masked}
+2025-06-22 16:59:25.340 DEBUG 19608 --- [http-nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.firedetect.controller.TemperatureController#getHighestTemperature(String)
+2025-06-22 16:59:25.350  INFO 19608 --- [http-nio-8080-exec-2] c.e.f.services.Impl.DeviceAuthService    : Access token expired or needs refresh. Attempting to acquire new token...
+2025-06-22 16:59:25.377 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.client.RestTemplate              : HTTP POST http://192.168.1.19/api/v1/token
+2025-06-22 16:59:25.401 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
+2025-06-22 16:59:25.407 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.client.RestTemplate              : Writing [TokenRequest(user=21218cca77804d2ba1922c33e0151105, key=21218cca77804d2ba1922c33e0151105)] as "application/json"
+2025-06-22 16:59:25.418 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.client.RestTemplate              : Response 200 OK
+2025-06-22 16:59:25.419 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.client.RestTemplate              : Reading to [com.example.firedetect.entity.TokenResponse]
+2025-06-22 16:59:25.425  INFO 19608 --- [http-nio-8080-exec-2] c.e.f.services.Impl.DeviceAuthService    : Successfully acquired new access token. Expires at: Mon Jun 23 16:47:10 CST 2025
+2025-06-22 16:59:25.426 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.client.RestTemplate              : HTTP GET http://192.168.1.19/api/v1/measurement/globTemp
+2025-06-22 16:59:25.429 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
+2025-06-22 16:59:25.442 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.client.RestTemplate              : Response 200 OK
+2025-06-22 16:59:25.443 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.client.RestTemplate              : Reading to [com.example.firedetect.entity.GlobalTemperatureResponse]
+2025-06-22 16:59:25.444  INFO 19608 --- [http-nio-8080-exec-2] c.e.f.s.Impl.DeviceMeasurementService    : Successfully retrieved global temperature from 192.168.1.19. Max temp: 32.550007
+2025-06-22 16:59:25.449 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2025-06-22 16:59:25.450 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [32.550007]
+2025-06-22 16:59:25.453 DEBUG 19608 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-06-22 17:03:52.772  INFO 27300 --- [main] c.e.firedetect.FiredetectApplication     : Starting FiredetectApplication using Java 1.8.0_241 on localhost with PID 27300 (D:\APP\java project\firedetect\target\classes started by 19183 in D:\APP\java project\firedetect)
+2025-06-22 17:03:52.774  INFO 27300 --- [main] c.e.firedetect.FiredetectApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-06-22 17:03:53.521  INFO 27300 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-06-22 17:03:53.528  INFO 27300 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-06-22 17:03:53.528  INFO 27300 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.62]
+2025-06-22 17:03:53.664  INFO 27300 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-06-22 17:03:53.664  INFO 27300 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 862 ms
+2025-06-22 17:03:54.799  WARN 27300 --- [main] c.b.m.core.injector.methods.Insert       : [com.example.firedetect.mapper.FenceMapper.insert] Has been loaded by XML or SqlProvider or Mybatis's Annotation, so ignoring this injection for [class com.baomidou.mybatisplus.core.injector.methods.Insert]
+2025-06-22 17:03:54.800  WARN 27300 --- [main] c.b.m.core.injector.methods.Delete       : [com.example.firedetect.mapper.FenceMapper.delete] Has been loaded by XML or SqlProvider or Mybatis's Annotation, so ignoring this injection for [class com.baomidou.mybatisplus.core.injector.methods.Delete]
+2025-06-22 17:03:54.803  WARN 27300 --- [main] c.b.m.core.injector.methods.Update       : [com.example.firedetect.mapper.FenceMapper.update] Has been loaded by XML or SqlProvider or Mybatis's Annotation, so ignoring this injection for [class com.baomidou.mybatisplus.core.injector.methods.Update]
+2025-06-22 17:03:55.355 DEBUG 27300 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-06-22 17:03:55.389 DEBUG 27300 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 28 mappings in 'requestMappingHandlerMapping'
+2025-06-22 17:03:55.409 DEBUG 27300 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-06-22 17:03:55.415 DEBUG 27300 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-06-22 17:03:55.501  WARN 27300 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: e0d41150-40c1-4486-b6b0-06c75f920459
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-06-22 17:03:55.540  INFO 27300 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will not secure any request
+2025-06-22 17:03:55.576  INFO 27300 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-06-22 17:03:55.584  INFO 27300 --- [main] c.e.firedetect.FiredetectApplication     : Started FiredetectApplication in 3.053 seconds (JVM running for 3.907)
+2025-06-22 17:04:08.231  INFO 27300 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-06-22 17:04:08.232  INFO 27300 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-06-22 17:04:08.232 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2025-06-22 17:04:08.232 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2025-06-22 17:04:08.232 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2025-06-22 17:04:08.232 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@1a9c31d
+2025-06-22 17:04:08.232 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@42cccf33
+2025-06-22 17:04:08.233 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-06-22 17:04:08.233  INFO 27300 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-06-22 17:04:08.244 DEBUG 27300 --- [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.firedetect.controller.TemperatureController#getHighestTemperature(String)
+2025-06-22 17:04:08.249 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/firedetect/temperature/highest-temperature?deviceIp=192.168.1.19", parameters={masked}
+2025-06-22 17:04:08.250 DEBUG 27300 --- [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.firedetect.controller.TemperatureController#getHighestTemperature(String)
+2025-06-22 17:04:08.259  INFO 27300 --- [http-nio-8080-exec-1] c.e.f.services.Impl.DeviceAuthService    : Access token expired or needs refresh. Attempting to acquire new token...
+2025-06-22 17:04:08.272 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.client.RestTemplate              : HTTP POST http://192.168.1.19/api/v1/token
+2025-06-22 17:04:08.301 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
+2025-06-22 17:04:08.307 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.client.RestTemplate              : Writing [TokenRequest(user=21218cca77804d2ba1922c33e0151105, key=21218cca77804d2ba1922c33e0151105)] as "application/json"
+2025-06-22 17:04:08.317 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.client.RestTemplate              : Response 200 OK
+2025-06-22 17:04:08.317 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.client.RestTemplate              : Reading to [com.example.firedetect.entity.TokenResponse]
+2025-06-22 17:04:08.322  INFO 27300 --- [http-nio-8080-exec-1] c.e.f.services.Impl.DeviceAuthService    : Successfully acquired new access token. Expires at: Mon Jun 23 16:47:10 CST 2025
+2025-06-22 17:04:08.324 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.client.RestTemplate              : HTTP GET http://192.168.1.19/api/v1/measurement/globTemp
+2025-06-22 17:04:08.327 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
+2025-06-22 17:04:08.330 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.client.RestTemplate              : Response 200 OK
+2025-06-22 17:04:08.330 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.client.RestTemplate              : Reading to [com.example.firedetect.entity.GlobalTemperatureResponse]
+2025-06-22 17:04:08.331  INFO 27300 --- [http-nio-8080-exec-1] c.e.f.s.Impl.DeviceMeasurementService    : Successfully retrieved global temperature from 192.168.1.19. Max temp: 32.750008 Min temp:27.950006 AVG temp:30.450006
+2025-06-22 17:04:08.335 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2025-06-22 17:04:08.335 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [GlobalTemperatureResponse(data=GlobalTemperatureResponse.GlobalTemperatureData(max=TemperaturePoint( (truncated)...]
+2025-06-22 17:04:08.340 DEBUG 27300 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK

@@ -1,0 +1,9 @@
+package com.example.firedetect.entity;
+
+import lombok.Data;
+
+@Data
+public class Point {
+    private int x;
+    private int y;
+}
